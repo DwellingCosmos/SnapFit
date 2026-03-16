@@ -5,3 +5,16 @@ node_modules/
 .env
 dist/
 build/
+.zsh_history
+.zsh_sessions
+.nvm/
+.npm/
+Desktop/
+Documents/
+Applications/
+.redhat/
+.idlerc/
+.claude/
+.zcompdump
+.zprofile
+.ssh/
